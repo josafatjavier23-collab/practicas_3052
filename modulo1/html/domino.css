@@ -1,0 +1,10 @@
+.ficha { width: 44px; height: 90px; margin: 10px auto; border: 2px solid #999; background: #fdf8ec; }
+.mitad { height: 50%; position: relative; }
+.mitad:first-child { border-bottom: 2px solid #999; }
+
+.mitad::before { content: ""; position: absolute; inset: 0; margin: auto;
+  width: 7px; height: 7px; border-radius: 50%; background: #000; }
+
+.tres::before  { box-shadow: -10px -10px #000, 10px 10px #000; }
+.cinco::before { box-shadow: -10px -10px #000, 10px -10px #000,
+                            -10px 10px #000, 10px 10px #000; }

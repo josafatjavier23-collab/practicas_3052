@@ -1,0 +1,23 @@
+#titulo {
+    color: darkblue;
+    text-align: center;
+}
+
+.aviso {
+    background-color: #fff3cd;
+    border-left: 5px solid #f0ad4e;
+    padding: 12px;
+}
+
+img {
+    display: block;
+    max-width: 220px;
+    margin: 16px auto 8px;
+}
+
+body {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}

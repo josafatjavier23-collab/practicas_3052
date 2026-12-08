@@ -1,0 +1,16 @@
+try:
+   #declarando una lista
+   materias = ["Programación", "Filosofía", "Matemáticas", "Inglés"]
+   print(materias[0])
+   materias.append("lengua y comunicacion")
+   print(materias)
+   materias[1]="biologia"
+   print(materias)
+   materias.remove("Matematicas")   
+   print(materias)
+except IndexError:
+    print("indice incorrecto")
+except ValueError:
+    print("ese elemento no está en la lista")
+
+
